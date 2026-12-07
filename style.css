@@ -45,7 +45,7 @@ h1{
     border: 1px dotted white;
     border-radius: 50%;
     animation: spin-left 14s linear infinite;
-    -webkit-animation: spin-left 14s linear infinite;
+    -webkit-animation: spin-left 5s linear infinite;
 }
 
 #neptune-label{
