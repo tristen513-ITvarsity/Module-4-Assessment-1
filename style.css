@@ -106,6 +106,34 @@ h1{
 #saturn-label{
     bottom: 527px;
 }
+
+/*========================= JUPITER =========================*/
+
+#jupiter{
+    width: 100px;
+    height: 100px;
+    margin: 45px;
+    z-index:1000:
+    animation: spin-right 10s linear infinite;
+-webkit-animation: spin-right 10s linear infinite;
+}
+
+#jupiter-orbit{
+    position: absolute;
+    width: 656px;
+    height:656px;
+    bottom: -238px;
+    left: 50%;
+    margin-left: -328px;
+    border: 1px dotted white;
+    border-radius: 50%;
+    animation: spin-left 10s linear infinite;
+    -webkit-animation: spin-left 10s linear infinite;
+}
+
+#jupiter-label{
+    bottom: 417px;
+}
 /*========================= PLEASE REMOVE =========================*/
 #container{
 transform: scale(0.8, 0.8) translate(0, 700px);
